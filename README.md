@@ -6,6 +6,12 @@ The Crop Yield Advisory Assistant is a data-based application that helps agricul
 
 It uses Python, Pandas, Streamlit and Groq AI to generate simple crop advisories in English and Tamil.
 
+
+
+Uploading crop-yield-advisory-google-chrome-2026-12-08-15-20-01_MbjoL8LC.mp4…
+
+
+
 ## 2. Objectives
 - Analyse farm-level crop yield data.
 - Calculate average yield by district and crop.
