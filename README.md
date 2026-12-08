@@ -8,7 +8,10 @@ It uses Python, Pandas, Streamlit and Groq AI to generate simple crop advisories
 
 
 
+
 Uploading crop-yield-advisory-google-chrome-2026-12-08-15-20-01_MbjoL8LC.mp4…
+
+
 
 
 
